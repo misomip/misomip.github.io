@@ -1,7 +1,10 @@
 ---
-layout: post
+layout: misomip2
 title: MIPkit-Perturbations
-date: 02-11-2023
+permalink: /misomip2/mipkit/perturbations/
+redirect_from:
+  - /misomip2_dir/misomip2_MIPkit-Perturbations_README/
+  - /misomip2_dir/misomip2_MIPkit-Perturbations_README.html
 ---
 
 [**Download MIPkit-Perturbations from Zenodo**](https://zenodo.org/doi/10.5281/zenodo.10046053)

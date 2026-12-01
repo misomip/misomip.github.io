@@ -1,14 +1,20 @@
 ---
-layout: post
+layout: misomip2
 title: MIPkit
-date: 02-11-2023
+permalink: /misomip2/mipkit/
+redirect_from:
+  - /misomip2_dir/misomip2_MIPkit/
+  - /misomip2_dir/misomip2_MIPkit.html
 ---
 
-* [**MIPkit–A (Amundsen)**](misomip2_MIPkitA_README.md) : Amundsen Sea ocean temperature and salinity data on horizontal slices, vertical sections and moorings. Amundsen basin ice surface velocities and surface elevation changes.
+* [**MIPkit–A (Amundsen)**](/misomip2/mipkit/amundsen/) : Amundsen Sea ocean temperature and salinity data on horizontal slices, vertical sections and moorings. Amundsen basin ice surface velocities and surface elevation changes.  
+  _Used for evaluating all Amundsen experiments (starting with {% include misomip2_phase_tag.html id=1 %})._
 
-* [**MIPkit–W (Weddell)**](misomip2_MIPkitW_README.md) : Weddell Sea ocean temperature and salinity data on horizontal slices, vertical sections and moorings. Filchner-Ronne basin ice surface velocities and surface elevation changes.
+* [**MIPkit–W (Weddell)**](/misomip2/mipkit/weddell/) : Weddell Sea ocean temperature and salinity data on horizontal slices, vertical sections and moorings. Filchner-Ronne basin ice surface velocities and surface elevation changes.  
+  _Used for evaluating all Weddell experiments (starting with {% include misomip2_phase_tag.html id=1 %})._
 
-* [**MIPkit-Perturbations**](misomip2_MIPkit-Perturbations_README.md) : Anomalies to perturbate the atmospheric forcing (and ocean lateral boundaries) in a very warm scenario, and ice-shelf geometry for ocean experiments with perturbed geometry.
+* [**MIPkit-Perturbations**](/misomip2/mipkit/perturbations/) : Anomalies to perturbate the atmospheric forcing (and ocean lateral boundaries) in a very warm scenario, and ice-shelf geometry for ocean experiments with perturbed geometry.  
+  _Needed for the \*-warm and \*-Pgeom/Fgeom experiments ({% include misomip2_phase_tag.html id=2 %} and {% include misomip2_phase_tag.html id=3 %})._
 
 <br>
 

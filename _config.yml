@@ -17,3 +17,5 @@ header-img: img/baniere.png
 markdown: kramdown
 permalink: pretty
 exclude: ["less","node_modules","Gruntfile.js","package.json","README.md"]
+plugins:
+  - jekyll-redirect-from

@@ -1,0 +1,3 @@
+{%- comment -%}Usage: {% include misomip2_phase_tag.html id=1 %} -> "🟢 Phase 1"{%- endcomment -%}
+{%- assign _p = site.data.misomip2_phases | where: "id", include.id | first -%}
+{%- include misomip2_status_icon.html status=_p.status -%}&nbsp;<a href="/misomip2/experiments/#{{ _p.anchor }}">Phase&nbsp;{{ _p.id }}</a>

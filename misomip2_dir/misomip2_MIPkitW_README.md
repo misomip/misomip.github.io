@@ -1,7 +1,10 @@
 ---
-layout: post
+layout: misomip2
 title: MIPkit-W (Weddell)
-date: 02-11-2023
+permalink: /misomip2/mipkit/weddell/
+redirect_from:
+  - /misomip2_dir/misomip2_MIPkitW_README/
+  - /misomip2_dir/misomip2_MIPkitW_README.html
 ---
 
 [**Download MIPkit-W from Zenodo**](http://doi.org/10.5281/zenodo.8316180)

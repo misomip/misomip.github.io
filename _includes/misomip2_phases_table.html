@@ -1,0 +1,20 @@
+{%- comment -%}Overview table of phases, driven by _data/misomip2_phases.yml.
+Usage: {% include misomip2_phases_table.html %}  or  {% include misomip2_phases_table.html deadline=true %} to add a Deadline column.{%- endcomment -%}
+<table class="m2-phases">
+  <thead>
+    <tr><th>Phase</th><th>Experiments</th><th>Status</th>{% if include.deadline %}<th>Deadline</th>{% endif %}<th></th></tr>
+  </thead>
+  <tbody>
+  {% for p in site.data.misomip2_phases %}
+    <tr class="m2-phase-{{ p.status }}">
+      <td><strong>Phase&nbsp;{{ p.id }}</strong><br>{{ p.short }}</td>
+      <td>{{ p.experiments | join: ", " }}</td>
+      <td class="m2-status">{% include misomip2_status_icon.html status=p.status %}&nbsp;{% if p.status == "open" %}<strong>Open</strong>{% elsif p.status == "closed" %}Closed{% else %}{{ p.when }}{% endif %}</td>
+      {% if include.deadline %}<td>{{ p.deadline }}</td>{% endif %}
+      <td class="m2-links">
+        {% if p.status == "open" and page.url != p.page %}<a class="m2-button" href="{{ p.page }}">Submit</a> {% endif %}<a href="/misomip2/experiments/#{{ p.anchor }}">Details</a>
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>

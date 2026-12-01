@@ -1,29 +1,23 @@
 ---
-layout: post
-title: MISOMIP2 Submissions
-date: 19-03-2026
+layout: misomip2
+title: Submit
+permalink: /misomip2/submit/
+redirect_from:
+  - /misomip2_dir/misomip2_submissions/
+  - /misomip2_dir/misomip2_submissions.html
 ---
 
-**🟢 The first phase of MISOMIP2 submissions is now open!**  
+## Current phases
 
-**Deadline:** Open-ended for now. We will update once we have an expected submission timeframe.
+Each MISOMIP2 phase has its own call for contributions. The steps below (preparing the data, creating a Zenodo archive, sending us the link) are the same for every phase.
 
----
+{% include misomip2_phases_table.html deadline=true %}
 
-## Submission focus
-
-At this stage, we are asking participants to submit results **only for the following experiments**:
-
-- **OceanA-hind**  
-- **OceanW-hind**  
-
-A brief overview of all experiments can be found [here](/misomip2_experiments.md), with further details available in the [protocol manuscript](https://gmd.copernicus.org/articles/17/7105/2024/).
-
-Submissions for the other MISOMIP2 experiments will be **requested in later calls**.
+A brief overview of all experiments can be found [here](/misomip2/experiments/), with further details available in the [protocol manuscript](https://gmd.copernicus.org/articles/17/7105/2024/).
 
 ---
 
-## Submission Instructions
+## Submission instructions
 
 Please follow these steps to submit your MISOMIP2 data contribution.
 
@@ -56,7 +50,7 @@ We will use [Zenodo](https://zenodo.org/) to host MISOMIP2 contributions. Each p
 
 Providing accurate metadata ensures your data is discoverable and reusable.
 
-- **Title:** Use a clear title, e.g., *“MISOMIP2 Ice-Shelf-Ocean Phase 1 – Model X”*  
+- **Title:** Use a clear title, e.g., *“MISOMIP2 Ice-Shelf-Ocean Phase n – Model X”* with *n*=1, 2 or 3
 - **Description:** Briefly describe the experiment, model, variables, time period, and any special notes.  
 - **Creators:** Add all team members who contributed.
 - **Community:** You can link your archive to the [MISOMIP2 community](https://zenodo.org/communities/misomip2) if you wish.  
@@ -77,7 +71,7 @@ Providing accurate metadata ensures your data is discoverable and reusable.
 
 ### 3. Submit your archive link
 
-- Send the Zenodo archive URL or DOI to the MISOMIP2 coordination team by email ([Jan De Rydt](jan.rydt@northumbria.ac.uk), [Nico Jourdain](nicolas.jourdain@univ-grenoble-alpes.fr))
+- Send the Zenodo archive URL or DOI to the MISOMIP2 coordination team by email ([Jan De Rydt](mailto:jan.rydt@northumbria.ac.uk), [Nico Jourdain](mailto:nicolas.jourdain@univ-grenoble-alpes.fr))
 - If your archive is private, **include the private link** so we can access it.
 
 ---
@@ -86,4 +80,3 @@ Providing accurate metadata ensures your data is discoverable and reusable.
 
 - We will acknowledge receipt of your data.  
 - If there are any immediate issues with file formats, metadata, or access, we will contact you shortly.
-

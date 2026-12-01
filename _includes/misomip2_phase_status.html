@@ -1,0 +1,4 @@
+{%- comment -%}Usage: {% include misomip2_phase_status.html id=1 %} -> one-line status for a phase.
+When open, adds a link to the phase's submission page (omitted on that page itself).{%- endcomment -%}
+{%- assign _p = site.data.misomip2_phases | where: "id", include.id | first -%}
+<p class="m2-phase-status m2-phase-{{ _p.status }}">{% include misomip2_status_icon.html status=_p.status %}&nbsp;{% if _p.status == "open" %}<strong>Open now</strong> {% unless page.url == _p.page %}&mdash; <a href="{{ _p.page }}">how to submit &raquo;</a>{% endunless %}{% elsif _p.status == "closed" %}Closed{% else %}{{ _p.when }}{% endif %}</p>

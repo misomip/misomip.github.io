@@ -2,6 +2,7 @@
 layout: post
 title: "the MISOMIP2 protocol paper is open for discussions"
 date: 2024-01-16
+tags: [misomip2]
 ---
 
 We have some good news to start the new year: the MISOMIP2 protocol is now available for discussion on the EGUsphere portal: [https://doi.org/10.5194/egusphere-2024-95](https://doi.org/10.5194/egusphere-2024-95)

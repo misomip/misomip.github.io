@@ -1,0 +1,9 @@
+{%- comment -%}One line per open phase; nothing shown if no phase is open.{%- endcomment -%}
+{% assign open_phases = site.data.misomip2_phases | where: "status", "open" %}
+{% if open_phases.size > 0 %}
+<div class="m2-banner">
+{% for p in open_phases %}
+  <p>🟢 <strong>Phase {{ p.id }} submissions are now open</strong> ({{ p.short | downcase }}: {{ p.experiments | join: ", " }}). <a href="{{ p.page }}">How to submit &raquo;</a></p>
+{% endfor %}
+</div>
+{% endif %}

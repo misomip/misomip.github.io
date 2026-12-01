@@ -1,0 +1,42 @@
+# Single source of truth for the MISOMIP2 phases (calls for contributions).
+#
+# TO OPEN A PHASE: change `status` from `upcoming` to `open`, update `when`,
+# write the instructions in the phase's submission page (see `page`), and add a
+# news post tagged `misomip2`. The banner, status tables, badges and
+# navigation on the landing, experiments, MIPkit and submission pages all
+# update from this file.
+#
+# status: upcoming | open | closed
+
+- id: 1
+  title: Ice-shelf–ocean hindcasts
+  short: Ocean hindcasts
+  status: open
+  when: "Open now"
+  experiments: ["OceanA-hind", "OceanW-hind"]
+  summary: Stand-alone ocean models with static ice shelves, compared to observations.
+  page: /misomip2/submit/
+  deadline: "Open-ended for now."
+  anchor: phase-1
+
+- id: 2
+  title: Ice-shelf–ocean perturbations
+  short: Ocean perturbations
+  status: open
+  when: "Open now"
+  experiments: ["OceanA-warm", "OceanW-warm", "OceanA-ctrl", "OceanW-ctrl", "OceanA-Pgeom", "OceanA-Fgeom", "OceanW-Pgeom", "OceanW-Fgeom"]
+  summary: Response of stand-alone ocean models to a very warm atmospheric perturbation and to modified ice-shelf geometry.
+  page: /misomip2/submit/
+  deadline: "Open-ended for now."
+  anchor: phase-2
+
+- id: 3
+  title: Ice-sheet–ocean (coupled) simulations
+  short: Coupled ice–ocean
+  status: upcoming
+  when: "Calls starting 2028"
+  experiments: ["IceOceanA-hind", "IceOceanW-hind", "IceOceanA-warm", "IceOceanW-warm", "IceOceanA-ctrl", "IceOceanW-ctrl"]
+  summary: Coupled ice-sheet–ocean models, for present-day and very warm conditions.
+  page: /misomip2/submit/
+  deadline: ""
+  anchor: phase-3
