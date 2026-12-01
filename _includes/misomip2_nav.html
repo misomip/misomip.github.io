@@ -1,14 +1,9 @@
-{%- comment -%}Sub-navigation shown on every MISOMIP2 page. Highlights the current section. The "|" separators are decorative.{%- endcomment -%}
+{%- comment -%}Sub-navigation shown on every MISOMIP2 page. Highlights the current section.{%- endcomment -%}
 <nav class="m2-subnav" aria-label="MISOMIP2 sections">
   <a href="/misomip2/"{% if page.url == "/misomip2/" %} class="active"{% endif %}>Overview</a>
-  <span class="m2-sep" aria-hidden="true">|</span>
   <a href="/misomip2/experiments/"{% if page.url contains "/misomip2/experiments" %} class="active"{% endif %}>Experiments</a>
-  <span class="m2-sep" aria-hidden="true">|</span>
   <a href="/misomip2/mipkit/"{% if page.url contains "/misomip2/mipkit" %} class="active"{% endif %}>MIPkit</a>
-  <span class="m2-sep" aria-hidden="true">|</span>
   <a href="/misomip2/submit/"{% if page.url contains "/misomip2/submit" %} class="active"{% endif %}>Submit</a>
-  <span class="m2-sep" aria-hidden="true">|</span>
   <a href="https://doi.org/10.5194/gmd-17-7105-2024">Protocol paper &#8599;</a>
-  <span class="m2-sep" aria-hidden="true">|</span>
   <a href="https://github.com/misomip/misomip2">Code &#8599;</a>
 </nav>

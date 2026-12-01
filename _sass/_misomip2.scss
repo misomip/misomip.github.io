@@ -8,25 +8,13 @@
     margin-bottom: 0;
 }
 
-.m2-header-img {
-    display: block;
-    width: 100%;
-    margin-bottom: $spacing-unit / 2;
-}
-
 .m2-subnav {
     display: flex;
     flex-wrap: wrap;
-    gap: 4px 10px;
-    align-items: center;
+    gap: 4px 18px;
     border-bottom: 1px solid $grey-color-light;
     margin-bottom: $spacing-unit;
     padding-bottom: 6px;
-    
-    .m2-sep {
-        color: $grey-color;
-        user-select: none;
-    }
 
     a {
         padding: 4px 2px;
