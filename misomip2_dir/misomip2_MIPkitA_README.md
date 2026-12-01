@@ -1,7 +1,10 @@
 ---
-layout: post
+layout: misomip2
 title: MIPkit-A (Amundsen)
-date: 02-11-2023
+permalink: /misomip2/mipkit/amundsen/
+redirect_from:
+  - /misomip2_dir/misomip2_MIPkitA_README/
+  - /misomip2_dir/misomip2_MIPkitA_README.html
 ---
 
 [**Download MIPkit-A from Zenodo**](https://doi.org/10.5281/zenodo.21405880)

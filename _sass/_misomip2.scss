@@ -1,0 +1,138 @@
+/**
+ * MISOMIP2 section: sub-navigation, status banner, phase table, cards
+ */
+
+.m2-crumb {
+    font-size: $small-font-size;
+    color: $grey-color;
+    margin-bottom: 0;
+}
+
+.m2-subnav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    border-bottom: 1px solid $grey-color-light;
+    margin-bottom: $spacing-unit;
+    padding-bottom: 6px;
+
+    a {
+        padding: 4px 2px;
+        border-bottom: 3px solid transparent;
+        color: $text-color;
+        text-decoration: none;
+
+        &:hover {
+            border-bottom-color: $grey-color-light;
+        }
+
+        &.active {
+            border-bottom-color: $brand-color;
+            font-weight: 600;
+        }
+    }
+}
+
+.m2-banner {
+    background: #eaf7ee;
+    border-left: 4px solid #2e9e55;
+    padding: 10px 15px;
+    margin-bottom: $spacing-unit;
+
+    p { margin: 0; }
+    p + p { margin-top: 6px; }
+}
+
+.m2-phase-status {
+    font-size: $base-font-size * 1.25;
+    margin-bottom: $spacing-unit / 2;
+}
+
+.m2-phases {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: $spacing-unit;
+    font-size: $small-font-size;
+
+    th, td {
+        text-align: left;
+        vertical-align: top;
+        padding: 8px 10px;
+        border-bottom: 1px solid $grey-color-light;
+    }
+
+    th {
+        border-bottom: 2px solid $grey-color-light;
+    }
+}
+
+.m2-phases {
+    .m2-phase-open { background: #f3fbf5; }
+    .m2-status { white-space: nowrap; }
+    .m2-links { white-space: nowrap; }
+}
+
+.m2-button {
+    display: inline-block;
+    background: $brand-color;
+    color: #fff !important;
+    padding: 2px 12px;
+    border-radius: 3px;
+    text-decoration: none;
+    margin-right: 6px;
+
+    &:hover { background: darken($brand-color, 10%); }
+}
+
+.m2-more {
+    margin-bottom: $spacing-unit;
+
+    summary {
+        cursor: pointer;
+        color: $brand-color;
+    }
+
+    > :not(summary) { margin-top: $spacing-unit / 2; }
+}
+
+.m2-phase-card {
+    border: 1px solid lighten($grey-color, 30%);
+    border-radius: 12px;
+    margin-bottom: $spacing-unit / 2;
+    padding: 14px 18px;
+}
+
+.m2-phase-head {
+    .m2-phase-status {
+        margin: 0;
+        font-size: $base-font-size * 1.1;
+    }
+}
+
+.m2-phase-line {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 10px;
+}
+
+.m2-phase-num {
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: $grey-color-light;
+    font-weight: 600;
+}
+
+.m2-phase-title {
+    margin: 0;
+    font-size: 20px;
+}
+
+.m2-phase-body {
+    margin-bottom: $spacing-unit * 1.5;
+}

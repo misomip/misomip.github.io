@@ -1,0 +1,9 @@
+{%- comment -%}Usage: {% include misomip2_phase_head.html id=1 %} -> card header: a row with the number tile and title, then the status line beneath it, all from _data/misomip2_phases.yml.{%- endcomment -%}
+{%- assign _p = site.data.misomip2_phases | where: "id", include.id | first -%}
+<div class="m2-phase-head">
+  <div class="m2-phase-line">
+    <span class="m2-phase-num">{{ _p.id }}</span>
+    <h2 class="m2-phase-title">{{ _p.title }}</h2>
+  </div>
+  {% include misomip2_phase_status.html id=_p.id %}
+</div>

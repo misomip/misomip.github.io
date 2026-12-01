@@ -2,6 +2,7 @@
 layout: post
 title: "the MISOMIP2 protocol paper is published !"
 date: 2024-09-24
+tags: [misomip2]
 ---
 
 The MISOMIP2 protocol paper is now published in GMD: 

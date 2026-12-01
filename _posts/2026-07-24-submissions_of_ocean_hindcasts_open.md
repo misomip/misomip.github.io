@@ -1,10 +1,11 @@
 ---
 layout: post
-title: "Calling for contributions to the ocean hindasts intercomparison"
+title: "Calling for contributions to the ocean hindcasts intercomparison"
 date: 2026-07-24
+tags: [misomip2]
 ---
 
-We are welcoming contributions to the OceanA-hind & OceanW-hind experiments. Please let us know if you intend to participate and still haven't been in touch with any of us.
+We are [welcoming contributions](/misomip2/submit/) to the OceanA-hind & OceanW-hind experiments. Please let us know if you intend to participate and still haven't been in touch with any of us.
 
 We now have [an exemple of complete dataset for these experiments](https://zenodo.org/records/21511729) (thanks Pierre Mathiot for the submission).
 

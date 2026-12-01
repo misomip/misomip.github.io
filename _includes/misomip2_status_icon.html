@@ -1,0 +1,2 @@
+{%- comment -%}Usage: {% include misomip2_status_icon.html status=phase.status %}{%- endcomment -%}
+{%- if include.status == "open" -%}🟢{%- elsif include.status == "closed" -%}⚪{%- else -%}🟡{%- endif -%}
