@@ -7,6 +7,8 @@ layout: default
     {% if page.url != "/misomip2/" %}<p class="m2-crumb"><a href="/misomip2/">MISOMIP2</a> &rsaquo; {{ page.title }}</p>{% endif %}
     <h1 class="post-title">{% if page.url == "/misomip2/" %}MISOMIP2{% else %}{{ page.title }}{% endif %}</h1>
   </header>
+  
+  {% if page.banner %}<img class="m2-header-img" src="{{ site.baseurl }}/img/{{ page.banner }}" alt="">{% endif %}
 
   {% include misomip2_nav.html %}
 

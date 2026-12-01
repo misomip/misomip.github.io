@@ -2,15 +2,10 @@
 layout: misomip2
 title: MISOMIP2
 permalink: /misomip2/
+banner: baniere_MISOMIP2.png
 redirect_from:
   - /misomip2
 ---
-
-<div>
-<img src="{{ site.baseurl }}/img/baniere_MISOMIP2.png" width="100%" height="100%"/>
-</div>
-
-<br>
 
 MISOMIP2 (initiated in 2019) compares ocean and coupled ice-sheet&ndash;ocean models against observations in two Antarctic regions, the Amundsen Sea (_A_) and the Weddell Sea (_W_), and tests their sensitivity to a very warm atmospheric perturbation and to changes in ice-shelf geometry. Models are welcome as they are, with standardised output variables and grids. An observational [MIPkit](/misomip2/mipkit) is provided to evaluate them.
 
