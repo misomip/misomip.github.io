@@ -14,6 +14,10 @@ permalink: /publications/
 
 The publications emanating from the MISOMIP consortium are in **bold**. The other publications make use of some of the MISOMIP configurations. 
 
+**2026**
+
+* **Yung, C. K., Asay-Davis, X. S., Adcroft, A., Bull, C. Y. S., De Rydt, J., Dinniman, M. S., Galton-Fenzi, B. K., Goldberg, D., Gwyther, D. E., Hallberg, R., Harrison, M., Hattermann, T., Holland, D. M., Holland, D., Holland, P. R., Jordan, J. R., Jourdain, N. C., Kusahara, K., Marques, G., Mathiot, P., Menemenlis, D., Morrison, A. K., Nakayama, Y., Sergienko, O., Smith, R. S., Stern, A., Timmermann, R., and Zhou, Q. (2026). Results of the second Ice Shelf–Ocean Model Intercomparison Project (ISOMIP+). The Cryosphere, 20, 2053–2088,** [doi:10.5194/tc-20-2053-2026](https://doi.org/10.5194/tc-20-2053-2026). 
+
 **2025**
 
 * Richter, O., Timmermann, R., Gudmundsson, G. H., and De Rydt, J. (2025). Coupling framework (1.0) for the Úa (2023b) ice sheet model and the FESOM-1.4 z-coordinate ocean model in an Antarctic domain. Geoscientific Model Development, 18(10), 2945-2960. [doi:10.5194/gmd-18-2945-2025](https://doi.org/10.5194/gmd-18-2945-2025)
