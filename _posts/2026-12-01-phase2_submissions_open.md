@@ -5,7 +5,7 @@ date: 2026-12-01
 tags: [misomip2]
 ---
 
-We are now welcoming contributions to the [Phase 2](/misomip2/submit/) experiments of MISOMIP2, in addition to the Phase 1 ocean hindcasts, which remain open:
+We are now welcoming contributions to the [Phase 2](/misomip2/experiments/#phase-2) experiments of MISOMIP2, in addition to the [Phase 1](/misomip2/experiments/#phase-1) ocean hindcasts, which remain open:
 
 - OceanA-warm & OceanW-warm
 - OceanA-ctrl & OceanW-ctrl
