@@ -136,3 +136,14 @@
 .m2-phase-body {
     margin-bottom: $spacing-unit * 1.5;
 }
+
+.m2-footnote {
+    font-size: $small-font-size;
+    color: $grey-color;
+}
+
+// A footnote directly under a table sits close to it
+.m2-phases + .m2-footnote {
+    margin-top: -$spacing-unit / 2;
+    margin-bottom: $spacing-unit;
+}

@@ -13,7 +13,7 @@
   short: Ocean hindcasts
   status: open
   when: "Open now"
-  experiments: ["OceanA-hind", "OceanW-hind"]
+  experiments: ["Ocean*-hind"]
   summary: Stand-alone ocean models with static ice shelves, compared to observations.
   page: /misomip2/submit/
   deadline: "Open-ended for now."
@@ -24,7 +24,7 @@
   short: Ocean perturbations
   status: open
   when: "Open now"
-  experiments: ["OceanA-warm", "OceanW-warm", "OceanA-ctrl", "OceanW-ctrl", "OceanA-Pgeom", "OceanA-Fgeom", "OceanW-Pgeom", "OceanW-Fgeom"]
+  experiments: ["Ocean*-ctrl", "Ocean*-warm", "Ocean*-Pgeom", "Ocean*-Fgeom"]
   summary: Response of stand-alone ocean models to a very warm atmospheric perturbation and to modified ice-shelf geometry.
   page: /misomip2/submit/
   deadline: "Open-ended for now."
@@ -35,7 +35,7 @@
   short: Coupled ice–ocean
   status: upcoming
   when: "Calls starting 2028"
-  experiments: ["IceOceanA-hind", "IceOceanW-hind", "IceOceanA-warm", "IceOceanW-warm", "IceOceanA-ctrl", "IceOceanW-ctrl"]
+  experiments: ["IceOcean*-hind", "IceOcean*-ctrl", "IceOcean*-warm"]
   summary: Coupled ice-sheet–ocean models, for present-day and very warm conditions.
   page: /misomip2/submit/
   deadline: ""

@@ -27,7 +27,7 @@ The protocol paper has been published: [doi:10.5194/gmd-17-7105-2024](https://do
 
 MISOMIP2 runs in three phases. Each phase has its own call for contributions.
 
-{% include misomip2_phases_table.html %}
+{% include misomip2_phases_table.html deadline=true %}
 
 ## Latest MISOMIP2 news
 
